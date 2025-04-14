@@ -1,0 +1,1 @@
+Book your path to wellness with Stone Healing’s [Mental Health Recovery Program](https://stonehealing.health/programs/). Our expert-guided sessions offer personalized care, holistic therapies, and a safe space for healing. Begin your journey toward emotional balance and inner peace. Reserve your spot today and take the first step toward a healthier, happier you.
